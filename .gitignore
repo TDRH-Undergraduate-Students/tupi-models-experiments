@@ -23,7 +23,8 @@ venv/
 
 # --- Project Specifics ---
 
-
+# Ignore models
+results/models/
 
 # Ignore HuggingFace cache
 mbart-large-50-many-to-many-mmt/
