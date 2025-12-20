@@ -1,0 +1,27 @@
+# Data Manipulation
+pandas
+numpy
+openpyxl
+scikit-learn
+tqdm
+
+# Environment
+python-dotenv
+
+# Machine Learning & NLP (Hugging Face)
+torch
+transformers
+sentencepiece
+accelerate
+datasets
+evaluate
+sacrebleu
+sentence-transformers
+
+# API Clients
+openai
+google-generativeai
+
+# Visualization
+matplotlib
+seaborn

@@ -1,0 +1,35 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+
+# --- Environment Variables (SEGURANÇA!) ---
+.env
+.env.local
+
+# --- IDE Settings ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- Project Specifics ---
+
+# Ignore models
+results/models/
+
+# Ignore HuggingFace cache
+mbart-large-50-many-to-many-mmt/
+nllb-200-distilled-600M/
+
+# Ignore training logs
+runs/
+wandb/
