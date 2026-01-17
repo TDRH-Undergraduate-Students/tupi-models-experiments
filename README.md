@@ -2,7 +2,7 @@
 
 This repository contains the source code, experiments, and datasets for the project **"Low-Resource Machine Translation: Implementation, Training, and Evaluation of LLM-Based Models for Portuguese ↔ Old Tupi Translation"**.
 
-Developed for the course **EP2 MAC0508 - Natural Language Processing**.
+Developed for the course **MAC0508 - Introduction to Natural Language Processing**.
 
 **Authors:**
 - Gustavo Bernardo Ribeiro
