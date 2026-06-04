@@ -1,27 +1,17 @@
-# Data Manipulation
-pandas
-numpy
-openpyxl
-scikit-learn
-tqdm
-
-# Environment
-python-dotenv
-
-# Machine Learning & NLP (Hugging Face)
-torch
 transformers
-sentencepiece
-accelerate
-datasets
+torch
+pandas            
+numpy
+scikit-learn
 evaluate
 sacrebleu
-sentence-transformers
-
-# API Clients
-openai
-google-generativeai
-
-# Visualization
+sentencepiece
+accelerate
+openpyxl
+tqdm
 matplotlib
 seaborn
+openai
+python-dotenv
+protobuf
+datasets
